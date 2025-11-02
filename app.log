@@ -1,0 +1,49 @@
+{"level":"info","ts":"2025-11-02T20:56:03.0760224Z","caller":"src/main.go:27","msg":"logger initialized","level":"info","app_file":"../app.log","payload_file":"../payload.log","json":false}
+{"level":"info","ts":"2025-11-02T20:56:03.1570032Z","caller":"src/main.go:27","msg":"oracle connected","host":"localhost","port":1521,"service":"XE"}
+{"level":"info","ts":"2025-11-02T20:56:03.2102113Z","caller":"src/main.go:27","msg":"rabbitmq connected","host":"localhost","port":5672,"vhost":"/","exchange":"forecast.item","routing_key":"request"}
+{"level":"info","ts":"2025-11-02T20:56:03.2192738Z","caller":"src/main.go:55","msg":"application started","name":"itemfc-request-generator","env":"prod","poll_interval":"5s","max_concurrent_jobs":5}
+{"level":"info","ts":"2025-11-02T20:56:03.2232708Z","caller":"src/main.go:55","msg":"poll cycle: fetched jobs","count":2}
+{"level":"info","ts":"2025-11-02T20:56:03.2232708Z","caller":"app/app.go:154","msg":"starting batch","jobs":2,"max_concurrent_jobs":5}
+{"level":"info","ts":"2025-11-02T20:56:03.2237714Z","caller":"app/app.go:201","msg":"processing started","job_id":1001}
+{"level":"info","ts":"2025-11-02T20:56:03.2237714Z","caller":"app/app.go:201","msg":"processing started","job_id":1002}
+{"level":"info","ts":"2025-11-02T20:56:03.2237714Z","caller":"app/app.go:213","msg":"buildRequest","job_id":1001}
+{"level":"info","ts":"2025-11-02T20:56:03.2237714Z","caller":"app/app.go:213","msg":"buildRequest","job_id":1002}
+{"level":"info","ts":"2025-11-02T20:56:03.2287721Z","caller":"app/app.go:213","msg":"flight loaded","flight_id":1,"flight_name":"Anel","flight_date":"2025-11-02T20:42:24.361622Z","items":2}
+{"level":"info","ts":"2025-11-02T20:56:03.2307714Z","caller":"app/app.go:220","msg":"message published","flight_id":1,"attempt":1}
+{"level":"info","ts":"2025-11-02T20:56:03.2317718Z","caller":"app/app.go:240","msg":"updateDB start","job_id":1001,"flight_id":1,"flight_name":"Anel"}
+{"level":"info","ts":"2025-11-02T20:56:03.2457754Z","caller":"app/app.go:240","msg":"updateDB success","job_id":1001,"flight":{"FlightID":1,"FlightName":"Anel","FlightDate":"2025-11-02T20:42:24.361622Z","Items":[{"FlightItemID":1,"FlightItemName":"Item1"},{"FlightItemID":2,"FlightItemName":"Item2"}]}}
+{"level":"info","ts":"2025-11-02T20:56:03.3107735Z","caller":"app/app.go:213","msg":"flight loaded","flight_id":2,"flight_name":"Bola","flight_date":"2025-11-02T20:42:33.867892Z","items":1}
+{"level":"info","ts":"2025-11-02T20:56:03.3117807Z","caller":"app/app.go:220","msg":"message published","flight_id":2,"attempt":1}
+{"level":"info","ts":"2025-11-02T20:56:03.3128931Z","caller":"app/app.go:240","msg":"updateDB start","job_id":1002,"flight_id":2,"flight_name":"Bola"}
+{"level":"info","ts":"2025-11-02T20:56:03.3193986Z","caller":"app/app.go:240","msg":"updateDB success","job_id":1002,"flight":{"FlightID":2,"FlightName":"Bola","FlightDate":"2025-11-02T20:42:33.867892Z","Items":[{"FlightItemID":3,"FlightItemName":"Item4"}]}}
+{"level":"info","ts":"2025-11-02T20:56:04.3198698Z","caller":"app/app.go:201","msg":"processing finished","job_id":1002,"duration":"1s"}
+{"level":"info","ts":"2025-11-02T20:56:07.2460602Z","caller":"app/app.go:201","msg":"processing finished","job_id":1001,"duration":"4s"}
+{"level":"info","ts":"2025-11-02T20:56:07.2460602Z","caller":"src/main.go:55","msg":"poll cycle completed","processed":2,"took":"4.0267864s"}
+{"level":"info","ts":"2025-11-02T20:56:10.7486646Z","caller":"src/main.go:51","msg":"shutdown requested"}
+{"level":"info","ts":"2025-11-02T20:56:10.7533Z","caller":"src/main.go:51","msg":"application stopped cleanly"}
+{"level":"info","ts":"2025-11-02T20:56:10.7533Z","caller":"src/main.go:55","msg":"context canceled during sleep, exiting"}
+{"level":"info","ts":"2025-11-02T20:56:38.0778598Z","caller":"src/main.go:27","msg":"logger initialized","level":"info","app_file":"../app.log","payload_file":"../payload.log","json":false}
+{"level":"info","ts":"2025-11-02T20:56:38.1653767Z","caller":"src/main.go:27","msg":"oracle connected","host":"localhost","port":1521,"service":"XE"}
+{"level":"info","ts":"2025-11-02T20:56:38.2198199Z","caller":"src/main.go:27","msg":"rabbitmq connected","host":"localhost","port":5672,"vhost":"/","exchange":"forecast.item","routing_key":"request"}
+{"level":"info","ts":"2025-11-02T20:58:53.6792015Z","caller":"src/main.go:27","msg":"logger initialized","level":"info","app_file":"../app.log","payload_file":"../payload.log","json":false}
+{"level":"info","ts":"2025-11-02T20:58:53.7287839Z","caller":"src/main.go:27","msg":"oracle connected","host":"localhost","port":1521,"service":"XE"}
+{"level":"info","ts":"2025-11-02T20:58:53.7942407Z","caller":"src/main.go:27","msg":"rabbitmq connected","host":"localhost","port":5672,"vhost":"/","exchange":"forecast.item","routing_key":"request"}
+{"level":"info","ts":"2025-11-02T20:58:53.8017408Z","caller":"src/main.go:55","msg":"application started","name":"itemfc-request-generator","env":"prod","poll_interval":"5s","max_concurrent_jobs":5}
+{"level":"info","ts":"2025-11-02T20:58:53.8042433Z","caller":"src/main.go:55","msg":"poll cycle: fetched jobs","count":0}
+{"level":"info","ts":"2025-11-02T20:58:53.8042433Z","caller":"app/app.go:154","msg":"starting batch","jobs":0,"max_concurrent_jobs":5}
+{"level":"info","ts":"2025-11-02T20:58:53.8042433Z","caller":"src/main.go:55","msg":"poll cycle completed","processed":0,"took":"2.0007ms"}
+{"level":"info","ts":"2025-11-02T20:58:58.8056543Z","caller":"src/main.go:55","msg":"poll cycle: fetched jobs","count":0}
+{"level":"info","ts":"2025-11-02T20:58:58.8056543Z","caller":"app/app.go:154","msg":"starting batch","jobs":0,"max_concurrent_jobs":5}
+{"level":"info","ts":"2025-11-02T20:58:58.8062731Z","caller":"src/main.go:55","msg":"poll cycle completed","processed":0,"took":"1.5067ms"}
+{"level":"info","ts":"2025-11-02T20:59:03.8079392Z","caller":"src/main.go:55","msg":"poll cycle: fetched jobs","count":0}
+{"level":"info","ts":"2025-11-02T20:59:03.8084341Z","caller":"app/app.go:154","msg":"starting batch","jobs":0,"max_concurrent_jobs":5}
+{"level":"info","ts":"2025-11-02T20:59:03.8084341Z","caller":"src/main.go:55","msg":"poll cycle completed","processed":0,"took":"1.7729ms"}
+{"level":"info","ts":"2025-11-02T20:59:08.8092047Z","caller":"src/main.go:55","msg":"poll cycle: fetched jobs","count":0}
+{"level":"info","ts":"2025-11-02T20:59:08.8092047Z","caller":"app/app.go:154","msg":"starting batch","jobs":0,"max_concurrent_jobs":5}
+{"level":"info","ts":"2025-11-02T20:59:08.8092047Z","caller":"src/main.go:55","msg":"poll cycle completed","processed":0,"took":"503µs"}
+{"level":"info","ts":"2025-11-02T20:59:13.8116686Z","caller":"src/main.go:55","msg":"poll cycle: fetched jobs","count":0}
+{"level":"info","ts":"2025-11-02T20:59:13.8116686Z","caller":"app/app.go:154","msg":"starting batch","jobs":0,"max_concurrent_jobs":5}
+{"level":"info","ts":"2025-11-02T20:59:13.8116686Z","caller":"src/main.go:55","msg":"poll cycle completed","processed":0,"took":"1.0065ms"}
+{"level":"info","ts":"2025-11-02T20:59:15.4735898Z","caller":"src/main.go:51","msg":"shutdown requested"}
+{"level":"info","ts":"2025-11-02T20:59:15.4765895Z","caller":"src/main.go:51","msg":"application stopped cleanly"}
+{"level":"info","ts":"2025-11-02T20:59:15.4765895Z","caller":"src/main.go:55","msg":"context canceled during sleep, exiting"}

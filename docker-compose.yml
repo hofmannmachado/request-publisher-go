@@ -1,0 +1,33 @@
+services:
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: "guest"
+      RABBITMQ_DEFAULT_PASS: "guest"
+      RABBITMQ_DEFAULT_VHOST: "/"
+    volumes:
+      - ./dev/rabbitmq/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf
+      - ./dev/rabbitmq/definitions.json:/etc/rabbitmq/definitions.json
+  oracle-xe:
+    image: gvenzl/oracle-xe:21-faststart
+    container_name: oracle-xe
+    environment:
+      ORACLE_PASSWORD: "MySuperSecretPass123"
+      ORACLE_DATABASE: "XE_PDB"
+    ports:
+      - "1521:1521"
+      - "5500:5500"
+    volumes:
+      - ora-data:/opt/oracle/oradata
+      - ./dev/oracle/init-scripts:/container-entrypoint-initdb.d
+    #shm_size: "1g"     # aumenta /dev/shm pra SGA não falhar
+    deploy:
+      resources:
+        limits:
+          memory: 4g   # evita OOM kill; Oracle XE gosta de ~2GB+, damos 4GB
+volumes:
+  ora-data:

@@ -1,0 +1,2 @@
+{"ts":"2025-11-02T20:56:03.2307714Z","payload":"request_payload","job_id":1001,"flight":{"FlightID":1,"FlightName":"Anel","FlightDate":"2025-11-02T20:42:24.361622Z","Items":[{"FlightItemID":1,"FlightItemName":"Item1"},{"FlightItemID":2,"FlightItemName":"Item2"}]}}
+{"ts":"2025-11-02T20:56:03.3128931Z","payload":"request_payload","job_id":1002,"flight":{"FlightID":2,"FlightName":"Bola","FlightDate":"2025-11-02T20:42:33.867892Z","Items":[{"FlightItemID":3,"FlightItemName":"Item4"}]}}
